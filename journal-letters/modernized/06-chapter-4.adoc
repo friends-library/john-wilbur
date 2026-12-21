@@ -239,7 +239,7 @@ but the following incident connected with it, is given from recollection by his 
 as nearly in his own words as could be recollected.]
 
 Ethan Foster accompanied us on this visit as far as Hartford;
-where I had a prospect of holding a public meeting;, should way open for it.
+where I had a prospect of holding a public meeting, should way open for it.
 We went to see the celebrated Joel Hawes,
 (popularly known as Dr. Hawes,) for the purpose of getting
 his consent for a meeting in his lecture room;
@@ -413,7 +413,7 @@ he has been at and passed through Manchester repeatedly,
 but we have neither seen him nor received a line or message from him,--true,
 we have not written to him,
 and it is but too plain that he does not want to
-have any intercaction with or help from us.
+have any interaction with or help from us.
 Anna Braithwaite and he were at the Quarterly Meeting at York in the 9th mo.
 together, also at that at Darlington, soon after; from there to Kendal Quarterly Meeting,
 and then it was planned for Isaac Braithwaite to go with E. B. as companion,
@@ -847,7 +847,7 @@ From John Beard to J. W.
 
 [.signed-section-context-open]
 Olveston, 6th mo.
-3rd,1834.
+3rd, 1834.
 
 [.salutation]
 My Very Dear Friend John Wilbur,
@@ -873,7 +873,7 @@ And he who attempts to get into this church and fold
 any other way than by Him who is still the door,
 is but "`a thief and a robber.`"
 
-And, my dear friend.
+And, my dear friend,
 I am greatly afraid that there are many such thieves and robbers,
 who have climbed up some other way,
 or if they have ever known a right entrance have turned their backs on the revelation
@@ -1018,7 +1018,7 @@ in Van Diemen`'s Land, 10th mo., 12th, 1833, and received at York, 4th mo., 3rd,
 [.embedded-content-document.letter]
 --
 
-I have not read through Jaffrey`'s Diary, but am pleased, interested,
+I have not read through Jaffray`'s Diary, but am pleased, interested,
 and instructed by what I have read.
 We are greatly comforted by reading John Wilbur`'s letters;
 it is real cause for thankfulness that he has been enabled to point
@@ -1344,7 +1344,7 @@ about what our blessed Saviour has done for them,
 having forsaken or slighted his witness in the conscience, can,
 notwithstanding all their high profession, be trusted for common honesty and sincerity.
 
-There is a lack of simplicity uprightness, straightforward acting;
+There is a lack of simplicity, uprightness, straightforward acting;
 and it manifests itself in our meetings for discipline, in political expediency,
 maneuvering, and subtle unworthy ways of getting things passed in meetings.
 From what I understand, things are more as could be wished in Ireland than here,
@@ -1518,7 +1518,7 @@ as an assistant--or by some termed a companion, but not by myself.
 This circumstance seemed to raise a "`hue and cry`"--or something like it,
 against me in almost every part of England; and at length,
 drew down a committee appointed by the "`Meeting for Sufferings`" to visit me at Portsmouth,
-namely: Peter Bedford, George Stacey, Josiah Yorster of Tottenham, and Samuel Gurney;
+namely: Peter Bedford, George Stacey, Josiah Forster of Tottenham, and Samuel Gurney;
 bringing with them the final determination of a Meeting
 for Sufferings specially convened on the occasion,
 which was--that I should be left at liberty to proceed on
@@ -1755,7 +1755,7 @@ I learn that things at the school are no better.
 Poor Seth and Mary have a fiery trial and my soul sympathizes with them deeply;
 I have trod their path and know it well.
 When that which was once known in our Society as
-skill and wisdom degenerates into maneuvre and stratagem,
+skill and wisdom degenerates into maneuver and stratagem,
 it is time things were stopped and resumed on a more honest plan.
 
 Hannah Backhouse and Anna Thorn are now about twelve days on their passage,
@@ -2652,7 +2652,7 @@ Hopkinton, 8th mo., 1837.
 [.salutation]
 My Dear Daughter,
 
-Your letter, forwarded by, was truly interesting and comfortable to us,
+Your letter, forwarded by +++_______+++, was truly interesting and comfortable to us,
 both in relation to your late dear sister, and your own trials and consolations,
 and I did rejoice in the peace and comfort which
 resulted from the testimony of our friend;
@@ -3123,7 +3123,7 @@ Many that have left have declared they were the first
 things that led them to these new views,
 it was so declared publicly by several of them to the London Committee.
 
-Dear John I have just read yours carefully over, and I do see clearly,
+Dear John, I have just read yours carefully over, and I do see clearly,
 and unite in your views respecting the writings of the Friend alluded to,
 so does my husband; and we are the same we ever were; and according to our ability,
 labor to uphold the Truth, and I cleared my mind in our last Select Yearly Meeting; but,
@@ -3168,7 +3168,7 @@ for that purpose--but I will leave this sad theme.
 I remain your affectionate friend, and sister in the Truth.
 
 [.signed-section-signature]
-Margaret Crossfield.
+Margaret Crosfield.
 
 --
 
@@ -3225,7 +3225,7 @@ I quote from memory.
 that if our precious testimonies are supported, it will be through suffering.
 They that are born after the flesh,
 always did and always will persecute them that are born after the Spirit.
-Our worthy and honorable predecessors were Persecuted even unto death itself.
+Our worthy and honorable predecessors were persecuted even unto death itself.
 That may be the case again;
 but it seems to me that it will more probably be of that kind,
 spoken of by our blessed Lord: "`Do you suppose that I came to give peace on earth?
@@ -3349,7 +3349,7 @@ which came under my notice, the author having deputed me to attend to it;
 I do not hesitate to say,
 the reasons and views of the committee of the Morning
 Meeting were inconsistent with our ancient principles,
-and directly contrary to R B.`'s [.book-title]#Apology.#
+and directly contrary to R. B.`'s [.book-title]#Apology.#
 
 It is a small committee of this meeting to whom is
 referred the close examination of MSS.+++;+++
@@ -3406,7 +3406,7 @@ I feared had escaped the proper care of the Morning Meeting,
 and I resisted, in consequence, our printing, as was proposed,
 a large edition of it for extensive circulation; this was a year ago;
 I then (last Yearly Meeting) took an opportunity of speaking to the author,
-stating my objections, and that I should still object, in our Meeting for Suffering,
+stating my objections, and that I should still object, in our Meeting for Sufferings,
 to its being again printed in its then state; at the same time,
 I felt that my controversy was necessarily against
 the Morning Meeting for having passed it,
@@ -3904,7 +3904,7 @@ nothing remaining but a lifeless carcass,
 and even this unlike that of the prophet who was slain by the lion,
 (for his carcass was not eaten,
 nor the ass on which he rode torn,) he must still be honored and cherished,
-as if he were a living
+as if he were a living man!
 
 [.signed-section-closing]
 Farewell.
@@ -3989,7 +3989,7 @@ which we were in the beginning brought out of;
 (surely George Fox would have no unity with us, but would cry,
 Woe! against us;) and the consequence of this is that either
 the cross (the power of God) is not preached among us,
-or else it is not it cannot be truly preached with convincing energy;
+or else it is not--it cannot be--truly preached with convincing energy;
 for I confess it seems a paradox to me, how any can really and truly preach the cross,
 testify against the worldly spirit, or exhort to faithfulness in any degree,
 while their own conduct contradicts what they preach!
@@ -4024,7 +4024,7 @@ Lydia A. Barclay.
 From Thomas B. Gould.
 
 [.signed-section-context-open]
-Newport, 3lst of 8th mo., 1839.
+Newport, 31st of 8th mo., 1839.
 
 [.salutation]
 My Dear Friend,
@@ -4552,7 +4552,7 @@ From J. W. to Thomas B. Gould.
 Hopkinton, 11th mo., 10th, 1840.
 
 [.salutation]
-My Dear Friend Thomas R. Gould,
+My Dear Friend Thomas B. Gould,
 
 I still feel the many obligations which I am under
 to you and other sympathizing Friends on your island;
@@ -4588,7 +4588,7 @@ have not been lacking, heretofore, in apparent endeavors to provoke and to aggra
 in order, as I believe, to obtain from me some unguarded act or expression,
 of which they might take an advantage.
 And now, at the Select Quarter, in order for a still greater effort to reproach me,
-J+++.+++ Header requested their appointment to be read,
+J+++.+++ Meader requested their appointment to be read,
 when R. Greene reported that they had endeavored to attend to their appointment,
 as way had opened for it,
 but that their labors had not as yet been attended with much success,
@@ -4761,7 +4761,7 @@ John Wilbur.
 To The Same.
 
 [.signed-section-context-open]
-Hopkinton, 9th of 3rd mo, 1841.
+Hopkinton, 9th of 3rd mo., 1841.
 
 [.salutation]
 My Dear Friend M+++_______+++,
