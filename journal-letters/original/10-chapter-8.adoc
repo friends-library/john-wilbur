@@ -30,7 +30,7 @@ and kindly consented to be my companion and sharer
 in the tribulations attendant on such an undertaking.
 
 [.offset]
-+++[+++The following letter was received from his friend Lydia A Barclay,
++++[+++The following letter was received from his friend Lydia A. Barclay,
 before he left home on this important visit:--]
 
 [.embedded-content-document.letter]
@@ -168,7 +168,7 @@ where were assembled about twenty Friends,
 by whom much unity with me was freely expressed, and felt to prevail,
 as well as much sympathy on account of the great sufferings
 and afflictions which had fallen to my lot.
-J+++.+++ B, a minister, and the only one here, was one of the company.
+J+++.+++ B., a minister, and the only one here, was one of the company.
 We were in company, while here,
 with a considerable number of Friends who seem resolved to hold fast to sound doctrines;
 and to have a hope that the current of unsound doctrine
@@ -513,7 +513,7 @@ gospel as professed and demonstrated by Friends,
 and to the discipline and testimonies of our religious Society,
 that I was reprehended by false brethren in New England,
 who inflicted the most cruel punishment in their power upon me,
-and even separated me from their community because I testified against those fake doctrines;
+and even separated me from their community because I testified against those false doctrines;
 thus furnishing clear and undeniable evidence that
 they themselves had received and believed in them.
 And as it is unreasonable to suppose that any body of professing Christians would
@@ -574,7 +574,7 @@ to the effecting of our salvation.
 We were not interrupted in this meeting,
 though by far the greater part appeared to embrace the new doctrines.
 
-We stayed here at George Hayman`'s until third day, the 2nd of 11th mo.,
+We stayed here at George Hayman`'s until third day, the 1st of 11th mo.,
 when we left Dorking, and went to Croydon, and put up at a public house.
 In the evening, called on Peter Bedford, who professed much kind feeling,
 but was very rife in his accusations, and discovered underneath,
@@ -824,7 +824,7 @@ as well as be the means of comforting and strengthening
 the rightly exercised and tribulated remnant among us.
 
 My dear friend, how awful does it seem to me that any should reject his ministry;
-surely the dust off the feet of the truly anointed servant;
+surely the dust off the feet of the truly anointed servants
 shall rise up at the day of judgment against these rejecters!
 And is it not said it shall be more tolerable for Sodom and Gomorrah,
 than for those where this is the case?
@@ -980,7 +980,7 @@ New Testament as most faithfully held by our worthy predecessors;
 and efforts were not wanting on their part to reclaim those who had thus departed.
 By the same Friends were also brought to view, the unhallowed attempts,
 by certain publications, to modify and change these pure doctrines;
-and they raised their testimony against these proceeding,
+and they raised their testimony against these proceedings,
 the doing of which was agreeable to the commands of the Lord to the holy prophets,
 and to the example and command of our Lord and his apostles;
 because exposing of the evil is as essential as the promulgation of the good,
@@ -1098,7 +1098,7 @@ but only took his skirt as a proof of his own fidelity.
 Saul`'s mind, filled with jealousy,
 resorted not to the dictates of best wisdom in deciding the most important questions,
 but was actuated by the strongest prejudice and fear for his own supposed safety,
-and therefore could not even listen to the just pleadings of Abimilech.
+and therefore could not even listen to the just pleadings of Ahimelech.
 But the third incumbent on the throne of Israel sought for wisdom,
 and by wisdom was led to hear the statements of both the claimants for the living child,
 thereby being enabled in a remarkable manner to make a righteous decision,
@@ -1123,7 +1123,7 @@ and that it may not withhold from those to whom they belong,
 the precious rights and privileges,
 which membership in our Society confers.`"--"`From
 the statements put forth by both bodies,
-it appears clear to as that important principles and usages of the Society,
+it appears clear to us that important principles and usages of the Society,
 as well as private rights,
 have been disregarded in the progress of the transactions therein recorded.
 Some of the most prominent points in which this has been done,
@@ -1279,7 +1279,7 @@ expressive of their full satisfaction with my visit to this country, and particu
 with my service at Leeds; expressing a full belief that my visit to England at this time,
 is in the ordering of Divine Providence.
 
-On second day our dear friend Daniel Pickard bearing as company, we went to Preston,
+On second day our dear friend Daniel Pickard bearing us company, we went to Preston,
 and lodged, and on third day, to Calder Bridge, and on fourth day had a meeting there,
 attended by all their members, and a number of other people,
 they having previous knowledge of our expecting to be there on that day.
